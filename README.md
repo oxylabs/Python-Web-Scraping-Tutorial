@@ -22,12 +22,29 @@
     - [Finding Nested Elements](#Finding-Nested-Elements)
     - [Exporting the data](#Exporting-the-data)
 - [Other Tools](#Other-Tools)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
 
 In this Python Web Scraping Tutorial, we will outline everything needed to get started with web scraping. We will begin with simple examples and move on to relatively more complex. 
 
 Python is arguably the most suitable programming language for web scraping because of its ease and a plethora of open source libraries. Some libraries make it easy to extract the data and to transform the data into any format needed, be it a simple CSV, to a more programmer-friendly JSON, or even save directly to the database.
 
 Web scraping with Python is so easy that it can be done in as little as 5 lines of code.
+
+## What is web scraping in Python?
+
+Web scraping is collecting data from web pages automatically instead of copying it by hand. In
+Python it is three steps: request the page, parse the HTML, and write the fields you want to a file
+or database.
+
+Two libraries cover almost all of it. **Requests** fetches the page; **Beautiful Soup** turns the
+HTML into objects you can search by tag, class or attribute. Everything else — Selenium, Playwright,
+Scrapy, lxml, pandas — is for cases those two do not reach: pages rendered by JavaScript, crawls
+across thousands of URLs, or faster parsing. This tutorial walks through the full path with
+Requests and Beautiful Soup, then exports the result to CSV.
 
 ## Web Scraping in 5 Lines of Code
 
@@ -309,3 +326,71 @@ Also, check this tutorial on [pypi](https://pypi.org/project/python-web-scraping
 ## Other Tools
 
 Some websites do not have data in the HTML but are loaded from other files using JavaScript. In such cases, you would need a solution that uses a browser. The perfect example would be to use Selenium. We have a [detailed guide on Selenium here](https://en.wikipedia.org/wiki/Web_scraping).
+
+## Practical use cases
+
+| Use case | What a Python scraper collects |
+| --- | --- |
+| Price monitoring | Competitor prices and stock status on the pages you track |
+| Market and product research | Listings, categories and rankings for a search term |
+| Lead generation | Public company details from directories and listing sites |
+| SEO and content research | Titles, headings and metadata across a set of pages |
+| News and brand monitoring | Articles mentioning a company, with dates and sources |
+| Training data for machine learning | Text and structured records gathered at scale |
+
+## Why choose Oxylabs?
+
+- **Skip the blocking problem:** CAPTCHA handling, JavaScript rendering and retries are part of the API, so your script keeps running.
+- **Built-in proxy management:** a 177M+ rotating proxy pool across 195 countries, so you don't manage IPs yourself.
+- **Structured output on demand:** results as clean JSON, HTML or Markdown, instead of parsing raw pages yourself.
+- **Reliable success rates:** built to keep working as the target site's markup and anti-bot defenses change.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Is web scraping with Python legal?
+
+Scraping publicly available data is generally allowed, but it depends on your jurisdiction, the data
+you collect and how you use it. Respect each site's terms, avoid personal data and get legal advice
+for your specific project.
+
+### Should I use Beautiful Soup or Scrapy?
+
+Beautiful Soup parses HTML and suits a script over a handful of pages, which is what this tutorial
+builds. Scrapy is a full crawling framework with scheduling, concurrency and pipelines — reach for
+it when you are crawling thousands of pages.
+
+### Why does my scraper return an empty result when the browser shows data?
+
+The page builds its content with JavaScript, so it is not in the HTML that Requests downloads.
+Render the page with Selenium or Playwright, or use an API that renders it for you.
+
+### How do I avoid getting blocked?
+
+Pace your requests, send realistic headers, and rotate IP addresses. A single IP making fast,
+identical requests is the pattern anti-bot systems look for.
+
+### How do I scrape data behind pagination?
+
+Follow the "next page" link or build the page URLs yourself, and loop until there are no more
+results. [Pagination With Python](https://github.com/oxylabs/Pagination-With-Python) covers both.
+
+### How do I save what I scrape?
+
+`pandas` writes a list of dicts straight to CSV or Excel in one line, which is what the export step
+in this tutorial does.
+
+## Learn more
+
+- [Oxylabs Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877) — parameters and request samples.
+- [What is web scraping](https://oxylabs.io/blog/what-is-web-scraping?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877) — the concepts behind this tutorial.
+- [Web API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877)
+
+More Python scraping repositories: [Beautiful Soup Parsing Tutorial](https://github.com/oxylabs/beautiful-soup-parsing-tutorial), [Web Scraping With Selenium](https://github.com/oxylabs/Web-Scraping-With-Selenium), [Scrapy Web Scraping](https://github.com/oxylabs/scrapy-web-scraping), [Asynchronous Web Scraping in Python](https://github.com/oxylabs/asynchronous-web-scraping-python), [Pagination With Python](https://github.com/oxylabs/Pagination-With-Python), [Rotating Proxies With Python](https://github.com/oxylabs/Rotating-Proxies-With-Python), [How to Build a Price Tracker](https://github.com/oxylabs/how-to-build-a-price-tracker)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
