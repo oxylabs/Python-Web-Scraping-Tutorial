@@ -344,7 +344,7 @@ Some websites do not have data in the HTML but are loaded from other files using
 - **Built-in proxy management:** a 177M+ rotating proxy pool across 195 countries, so you don't manage IPs yourself.
 - **Structured output on demand:** results as clean JSON, HTML or Markdown, instead of parsing raw pages yourself.
 - **Reliable success rates:** built to keep working as the target site's markup and anti-bot defenses change.
-- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877).
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=python-web-scraping-tutorial&groupid=877).
 - **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
 
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
@@ -385,12 +385,12 @@ in this tutorial does.
 
 ## Learn more
 
-- [Oxylabs Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877) — parameters and request samples.
-- [What is web scraping](https://oxylabs.io/blog/what-is-web-scraping?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877) — the concepts behind this tutorial.
-- [Web API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877)
+- [Oxylabs Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=python-web-scraping-tutorial&groupid=877) — parameters and request samples.
+- [What is web scraping](https://oxylabs.io/blog/what-is-web-scraping?utm_source=github&utm_medium=referral&utm_content=python-web-scraping-tutorial&groupid=877) — the concepts behind this tutorial.
+- [Web API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=python-web-scraping-tutorial&groupid=877)
 
 More Python scraping repositories: [Beautiful Soup Parsing Tutorial](https://github.com/oxylabs/beautiful-soup-parsing-tutorial), [Web Scraping With Selenium](https://github.com/oxylabs/Web-Scraping-With-Selenium), [Scrapy Web Scraping](https://github.com/oxylabs/scrapy-web-scraping), [Asynchronous Web Scraping in Python](https://github.com/oxylabs/asynchronous-web-scraping-python), [Pagination With Python](https://github.com/oxylabs/Pagination-With-Python), [Rotating Proxies With Python](https://github.com/oxylabs/Rotating-Proxies-With-Python), [How to Build a Price Tracker](https://github.com/oxylabs/how-to-build-a-price-tracker)
 
 ## Contacts
 
-If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=Python-Web-Scraping-Tutorial&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=python-web-scraping-tutorial&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
